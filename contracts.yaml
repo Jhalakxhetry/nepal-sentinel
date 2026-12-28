@@ -1,0 +1,19 @@
+city:
+  type: text
+  allowed: [Kathmandu, Pokhara, Biratnagar, Nepalgunj]
+time:
+  type: time
+temperature:
+  type: number
+  min: -40
+  max: 50
+rain:
+  type: number
+  min: 0
+pm2_5:
+  type: number
+  min: 0
+pm10:
+  type: number
+  min: 0
+   

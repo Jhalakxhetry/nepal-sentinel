@@ -1,0 +1,4 @@
+venv/
+sentinel.duckdb
+__pycache__/
+.pytest_cache/
